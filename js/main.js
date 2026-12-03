@@ -19,14 +19,6 @@
     });
   }
 
-  document.querySelectorAll('a[href="/free-ranking-report/"]').forEach(function (link) {
-    link.addEventListener('click', function () {
-      if (typeof gtag === 'function') {
-        gtag('event', 'audit_page_open', { link_url: link.href });
-      }
-    });
-  });
-
   // -- Existing-client request journey ----------------------------------
   // The hub click is an intent signal. A successful request is counted only
   // on a dedicated success URL that GHL must use after a valid submission.

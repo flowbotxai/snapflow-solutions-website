@@ -1,3 +1,7 @@
+# Retired free audit offer: send old links to current SEO service information.
+/free-ranking-report /seo-ai-search/ 301!
+/free-ranking-report/* /seo-ai-search/ 301!
+
 # Canonical production host only; deploy previews and branch hosts stay separate.
 https://sunny-maamoul-0ec979.netlify.app/* https://snapflowsolutions.com/:splat 301!
 http://sunny-maamoul-0ec979.netlify.app/* https://snapflowsolutions.com/:splat 301!
