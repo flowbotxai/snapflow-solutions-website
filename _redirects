@@ -1,3 +1,15 @@
+# Retired duplicate service pages: permanent redirects to current content.
+/digital-marketing /#services 301!
+/digital-marketing/* /#services 301!
+/google-ads-local-seo /#services 301!
+/google-ads-local-seo/* /#services 301!
+/business-consulting /#how 301!
+/business-consulting/* /#how 301!
+/operations-automation /customer-management-admin-automation/ 301!
+/operations-automation/* /customer-management-admin-automation/ 301!
+/metro-detroit /service-area/ 301!
+/metro-detroit/* /service-area/ 301!
+
 # Retired free audit offer: send old links to current SEO service information.
 /free-ranking-report /seo-ai-search/ 301!
 /free-ranking-report/* /seo-ai-search/ 301!
@@ -46,8 +58,8 @@ https://www.aidentguy.com/* /retired-content.html 404!
 # current Michigan page. These explicit rules are intentionally listed here
 # (rather than relying only on a catch-all) so old indexed Georgia URLs pass
 # their signals to a relevant live page.
-/ai-lead-capture /operations-automation/ 301!
-/ai-lead-capture/* /operations-automation/ 301!
+/ai-lead-capture /customer-management-admin-automation/ 301!
+/ai-lead-capture/* /customer-management-admin-automation/ 301!
 /ai-search-visibility /seo-ai-search/ 301!
 /ai-search-visibility/* /seo-ai-search/ 301!
 /chattanooga /service-area/ 301!
