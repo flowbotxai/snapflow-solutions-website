@@ -8,7 +8,7 @@ test('public pages use the current Michigan phone and location', async () => {
   const pages = await Promise.all([
     read('index.html'),
     read('service-area/index.html'),
-    read('local-seo/index.html'),
+    read('seo-ai-search/index.html'),
   ]);
   const publicCopy = pages.join('\n');
 
@@ -21,9 +21,10 @@ test('public pages use the current Michigan phone and location', async () => {
 test('retired Georgia campaign URLs permanently redirect to current pages', async () => {
   const redirects = await read('_redirects');
 
-  assert.match(redirects, /^\/ai-lead-capture\/\* \/operations-automation\/ 301!$/m);
+  assert.match(redirects, /^\/ai-lead-capture\/\* \/customer-management-admin-automation\/ 301!$/m);
   assert.match(redirects, /^\/ai-search-visibility\/\* \/seo-ai-search\/ 301!$/m);
-  assert.match(redirects, /^\/about\/\* \/ 301!$/m);
+  assert.doesNotMatch(redirects, /^\/about\/\* \/ 301!$/m);
+  assert.match(await read('about/index.html'), /About SnapFlow Solutions/);
   assert.match(redirects, /^\/chattanooga\/\* \/service-area\/ 301!$/m);
   assert.match(redirects, /^\/ringgold\/\* \/service-area\/ 301!$/m);
 });
@@ -40,13 +41,11 @@ test('national service scope preserves the real Michigan business location', asy
   assert.doesNotMatch(home, /where we&rsquo;re most useful/);
 });
 
-test('national commercial pages and regional landing page have distinct positioning', async () => {
-  const home = await read('index.html');
-  const localSeo = await read('local-seo/index.html');
-
-  const regional = await read('metro-detroit/index.html');
-  assert.match(home, /<title>SnapFlow Solutions \| Marketing, Customer Communication & Automation<\/title>/);
-  assert.match(localSeo, /<title>Local SEO for Service Businesses Nationwide \| Snap Flow<\/title>/);
-  assert.match(regional, /Growth systems for Metro Detroit service businesses/);
-  assert.match(regional, /rel="canonical" href="https:\/\/snapflowsolutions\.com\/metro-detroit\/"/);
+test('current SEO and service-area pages retain distinct routes and positioning', async () => {
+  const seo = await read('seo-ai-search/index.html');
+  const area = await read('service-area/index.html');
+  assert.match(seo, /Local SEO &amp; AI Search/);
+  assert.match(seo, /rel="canonical" href="https:\/\/snapflowsolutions\.com\/seo-ai-search\/"/);
+  assert.match(area, /Better systems for service businesses nationwide/);
+  assert.match(area, /rel="canonical" href="https:\/\/snapflowsolutions\.com\/service-area\/"/);
 });

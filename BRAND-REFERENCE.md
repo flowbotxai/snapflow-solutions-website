@@ -67,3 +67,15 @@ HEX is the digital master, not a universal CMYK recipe. Convert using the printe
 
 ## Preservation and launch status
 This pass changes shared visual CSS and adds presentation classes/cache keys only. Existing text, links, forms, scripts, tracking attributes, image files and integration code are preserved. Production remains untouched. The redesigned homepage already had a deliberately non-submitting preview form and no production analytics: those existing launch blockers remain in REDESIGN-HANDOFF.md. Do not interpret this visual pass as launch approval.
+
+## Approved gold action buttons — December 7, 2026
+
+Use the shared Cogent-style gold CTA tokens in `css/redesign.css` for every gold button (`.btn--gold`), including Text It Done and Build My Bundle. Default fill: 120-degree gradient from #E7AC42 to #FFDC83; dark #171B24 text, #FFE7A4 bright border, and the shared two-layer gold halo plus inset highlight. Hover/focus fill: #F6BE58 to #FFE6A0 with the stronger shared halo. Keep blue actions blue. This owner-approved button treatment supersedes earlier flat gold button experiments and the earlier no-gold-fill rule for these CTAs. Do not deploy without authorization.
+
+## December 7 pricing and checkout decisions (supersedes older button guidance)
+
+- Gold purchase/action buttons use the approved Cogent-style gold: gradient #E7AC42 → #FFDC83 with navy text and restrained gold glow. Native HighLevel controls that only accept one solid hex should use #E7AC42, with navy #002B43 text where the editor supports it. Do not leave default green payment buttons.
+- Blue purchase buttons retain the approved supporting blue and softened glow. Native payment provider logos and bank/card controls are provider-owned, not SnapFlow branding.
+- Horizontal transparent primary logo is for wide headers and email/invoice headers. Square logo slots should use a transparent vertical lockup with the symbol above the name, using the SAME approved symbol and navy/gold lettering.
+- Do not use the old navy-background square logo or the old white-lettered transparent legacy lockup on a white page. Current vertical master: assets/redesign/snapflow-vertical-gold-navy.svg and transparent 800x800 PNG. Derived by repositioning the existing outlined vector groups; path geometry and colors verified unchanged. Do not falsely label the legacy transparent PNG as the new vertical master.
+- Local active HTML audit found current horizontal SVG references across the site and current transparent email-logo PNG in the newsletter templates. Native Business Profile now uses the transparent vertical lockup for fixed square checkout avatars; invoice Business Information independently uses the current horizontal logo. Invoice layout and Payment Link Customization saved in approved gold; final invoice-payment popup still renders default green and needs a HighLevel-side resolution.

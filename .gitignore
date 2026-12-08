@@ -1,3 +1,16 @@
 preview.html
 
 dist/
+
+# Local payment credentials
+.env.local
+.env.*.local
+
+# Temporary atomic credential writes
+.ghl-config-*
+
+# Private local test record references
+.ghl-*.local.json
+
+# Local-only test checkout state (customer/evidence records)
+.ghl-checkout-state.local/

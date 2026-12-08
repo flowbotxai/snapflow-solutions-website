@@ -1,0 +1,19 @@
+{
+  "purpose": "Third-party product marks identifying illustrative integration platforms. No partnership or endorsement claimed.",
+  "assets": {
+    "google-sheets": "https://n8n.io/nodes/google-sheets.svg",
+    "gmail": "https://n8n.io/nodes/gmail.svg",
+    "google-drive": "https://n8n.io/nodes/google-drive.svg",
+    "google-calendar": "https://n8n.io/nodes/google-calendar.svg",
+    "highlevel": "https://n8n.io/nodes/highlevel.svg",
+    "quickbooks-online": "https://n8n.io/nodes/quickbooks-online.svg",
+    "asana": "https://n8n.io/nodes/asana.svg",
+    "shopify": "https://n8n.io/nodes/shopify.svg",
+    "slack": "https://n8n.io/nodes/slack.svg",
+    "notion": "https://n8n.io/nodes/notion.svg",
+    "airtable": "https://n8n.io/nodes/airtable.svg",
+    "clickup": "https://n8n.io/nodes/clickup.svg",
+    "jotform-trigger": "https://n8n.io/nodes/jotform-trigger.svg",
+    "jobber": "https://cdn.zapier.com/storage/services/c5d6e99fb9d0bbbd164b35b959542392.png"
+  }
+}
