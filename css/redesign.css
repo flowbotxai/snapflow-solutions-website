@@ -3575,7 +3575,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #00
 .sf-manual-service{display:flex;flex-direction:column;text-align:center;padding:22px 16px;border:1px solid #e7c681;border-radius:16px;background:#fff;gap:12px}
 .sf-manual-service h3{font-size:20px;line-height:1.3;min-height:52px;margin:0;display:flex;align-items:center;justify-content:center}
 .sf-manual-service p{font-size:18px;margin:0 0 8px}
-.sf-manual-service .btn{width:100%;margin-top:auto;min-height:76px;display:flex;align-items:center;justify-content:center;white-space:normal;font-size:16px}
+.sf-pricing-page .sf-manual-service .btn{width:100%;margin-top:auto;min-height:76px!important;height:76px!important;display:flex;align-items:center;justify-content:center;white-space:normal;font-size:16px}
 .sf-manual-eligibility{max-width:860px;margin:28px auto;font-size:18px;line-height:1.65}
 .sf-manual-eligibility summary{color:#147dc0;text-align:center;font-weight:700;cursor:pointer;text-decoration:underline}
 .sf-manual-eligibility ul{padding-left:24px}
