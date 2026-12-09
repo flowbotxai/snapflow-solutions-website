@@ -23,3 +23,6 @@ body{font-size:19px}.eyebrow,.tag,.card-note,.draft,.terms-note,footer>span{font
 @media(prefers-reduced-motion:reduce){.flow-nav a{transition:none}.flow-nav a:hover{transform:none}}
 
 .referral-legal{max-width:760px;margin:0 auto 28px;font-size:16px;line-height:1.6;color:var(--muted)}.referral-legal a{color:#0879b9;font-weight:700;text-underline-offset:4px}.referral-legal p{font-size:16px;margin:10px auto 0}
+
+/* Optional service credits are visible before signup, not hidden in legal copy. */
+.client-credit{max-width:680px;margin:0 auto 28px;padding:20px 24px;border:1px solid var(--gold);border-radius:14px;background:#fff7e5;text-align:center;color:var(--navy)}.client-credit strong{display:block;font-size:22px;line-height:1.35;margin-bottom:8px}.client-credit p{font-size:18px;line-height:1.55}.hero .client-credit+.button{margin-top:0}
