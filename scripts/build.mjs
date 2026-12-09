@@ -34,11 +34,6 @@ async function processPages(dir, prefix='') {
     if (production && rel.startsWith('referrals/')) {
       html = html.replace(/LOCAL REVIEW/g, 'PROGRAM PREVIEW').replace(/LOCAL CONCEPT/g, 'PROGRAM PREVIEW').replace(/Unpublished concept/g, 'Program preview');
     }
-    if (production && rel === 'services-pricing/index.html') {
-      html = html.replace(/(<h1[^>]*>[\s\S]*?<\/h1>)/, '$1<p class="sf-price-note" role="note">Checkout preview: payments remain in test mode. Please do not enter real card details. Bundle checkout is still being finalized.</p>');
-      html = html.replace('buy.disabled=quote.services.length<2;', 'buy.disabled=true;');
-      html = html.replace("status.textContent=quote.services.length<2?'Choose at least two eligible services to continue to test checkout.':'Native HighLevel test checkout. No live payments. Your savings are included automatically.';", "status.textContent='Bundle checkout is being finalized. No live payments are available.';");
-    }
     // Newsletter remains reviewable in previews; enable only after live delivery is verified.
     if (production && process.env.NEWSLETTER_ENABLED !== 'true' && rel === 'index.html') {
       html = html.replace(/<section class="sf-newsletter"[\s\S]*?<\/section>/, '');
